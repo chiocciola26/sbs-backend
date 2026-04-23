@@ -1,0 +1,14 @@
+[
+  {
+    "id": "SBS-001",
+    "volume": 1,
+    "question": "Chi è Luffy?",
+    "answer": "Monkey D. Luffy è il capitano dei Mugiwara.",
+    "characters": [
+      "Luffy"
+    ],
+    "tags": [
+      "Personaggi"
+    ]
+  }
+]
